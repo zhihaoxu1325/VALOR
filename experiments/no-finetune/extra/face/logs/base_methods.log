@@ -1,0 +1,6 @@
+SVD 0.20168881348824041
+ALDS-1g 0.20000982722265648
+LCNN-C 0.20003960914433216
+SVD {'correct': 875, 'n': 1000, 'metric': 'verification_pct', 'score': 87.5, 'threshold': 0.4970000000000001, 'err': 7.510185241699219e-06}
+ALDS-1g {'correct': 882, 'n': 1000, 'metric': 'verification_pct', 'score': 88.2, 'threshold': 0.48050000000000004, 'err': 6.496906280517578e-06}
+LCNN-C {'correct': 680, 'n': 1000, 'metric': 'verification_pct', 'score': 68.0, 'threshold': 0.611, 'err': 6.064772605895996e-06}

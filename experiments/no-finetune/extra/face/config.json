@@ -1,0 +1,1 @@
+{"seed": 855, "min_mac_saving": 0.2, "test": 1000, "cal": 32, "select": 32, "eta": [32, 4, 8, 16, 64, 128, 256], "VALOR": {"trials": 192, "shortlist": 3}, "BSR": {"beam": 24, "shortlist": 3}, "ALDS_groups": 1, "LCNN": "C-step only, raw squared residual + lambda*MAC, zero dual", "finetune": false}

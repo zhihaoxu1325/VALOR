@@ -1,0 +1,21 @@
+SVD 99.8 [87.5, 87.5, 87.5, 87.5, 87.5, 87.5, 87.5] 14.266295000000001
+ALDS-1g 99.8 [88.2, 88.2, 88.2, 88.2, 88.2, 88.2, 88.2] 15.672656
+BSR-beam 99.8 [98.7, 98.7, 98.7, 98.7, 98.7, 98.7, 98.7] 15.964104285714285
+LCNN-C 99.8 [68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0] 16.253156285714287
+VALOR 99.8 [96.7, 96.7, 96.7, 96.6, 99.4, 99.4, 97.2] 16.230718142857143
+checked 35 42 1000
+105 rows
+{'model': 'ResNet-50', 'method': 'VALOR', 'metric': 'top1_pct', 'n': '1000', 'original': '80.8', 'rank_sets': 4, 'score': 39.7, 'accuracy_loss_pp': 41.1, 'flop_reduction_pct': 20.01095, 'instruction_reduction_pct': 15.13616, 'rvv_reduction_pct': 17.48491}
+{'model': 'MobileNetV2', 'method': 'VALOR', 'metric': 'top1_pct', 'n': '1000', 'original': '71.2', 'rank_sets': 5, 'score': 0.2, 'accuracy_loss_pp': 71.0, 'flop_reduction_pct': 20.03944, 'instruction_reduction_pct': 9.41263, 'rvv_reduction_pct': 11.88255}
+{'model': 'ArcFace', 'method': 'VALOR', 'metric': 'verification_pct', 'n': '1000', 'original': '99.8', 'rank_sets': 4, 'score': 97.52857, 'accuracy_loss_pp': 2.27143, 'flop_reduction_pct': 20.01494, 'instruction_reduction_pct': 16.23072, 'rvv_reduction_pct': 17.97371}
+SVD 43.26277528817639 [5.899, 5.899, 5.899, 5.899, 5.899, 5.899, 5.899] 10.031471142857143
+ALDS-1g 43.26277528817639 [11.367, 11.367, 11.367, 11.367, 11.367, 11.367, 11.367] 15.731792428571428
+BSR-beam 43.26277528817639 [39.474, 39.474, 39.474, 39.474, 39.474, 39.474, 39.474] 16.051045714285717
+LCNN-C 43.26277528817639 [36.639, 36.639, 36.639, 36.639, 36.639, 36.639, 36.639] 15.837836571428571
+VALOR 43.26277528817639 [38.835, 38.835, 38.835, 38.835, 38.835, 38.835, 40.121] 16.975916714285713
+checked 35 42 500
+140 rows
+{'model': 'ResNet-50', 'method': 'VALOR', 'metric': 'top1_pct', 'n': '1000', 'original': '80.8', 'rank_sets': 4, 'score': 39.7, 'accuracy_loss_pp': 41.1, 'flop_reduction_pct': 20.01095, 'instruction_reduction_pct': 15.13616, 'rvv_reduction_pct': 17.48491}
+{'model': 'MobileNetV2', 'method': 'VALOR', 'metric': 'top1_pct', 'n': '1000', 'original': '71.2', 'rank_sets': 5, 'score': 0.2, 'accuracy_loss_pp': 71.0, 'flop_reduction_pct': 20.03944, 'instruction_reduction_pct': 9.41263, 'rvv_reduction_pct': 11.88255}
+{'model': 'ArcFace', 'method': 'VALOR', 'metric': 'verification_pct', 'n': '1000', 'original': '99.8', 'rank_sets': 4, 'score': 97.52857, 'accuracy_loss_pp': 2.27143, 'flop_reduction_pct': 20.01494, 'instruction_reduction_pct': 16.23072, 'rvv_reduction_pct': 17.97371}
+{'model': 'YOLOv4', 'method': 'VALOR', 'metric': 'COCO_AP_50_95', 'n': '500', 'original': '43.26277528817639', 'rank_sets': 2, 'score': 39.01903, 'accuracy_loss_pp': 4.24374, 'flop_reduction_pct': 20.00143, 'instruction_reduction_pct': 16.97592, 'rvv_reduction_pct': 18.47444}

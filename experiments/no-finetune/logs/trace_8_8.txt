@@ -1,0 +1,69 @@
+core   0: >>>>  _start
+core   0: 0x0000000080000000 (0x00006299) c.lui   t0, 0x6
+core   0: 0x0000000080000002 (0x6002829b) addiw   t0, t0, 1536
+core   0: 0x0000000080000006 (0x3002a073) csrs    mstatus, t0
+core   0: 0x000000008000000a (0x0d1072d7) vsetvli t0, zero, e32, m2, ta, ma
+core   0: >>>>  .Lpcrel_hi0
+core   0: 0x000000008000000e (0x00001417) auipc   s0, 0x1
+core   0: 0x0000000080000012 (0x0b240413) addi    s0, s0, 178
+core   0: 0x0000000080000016 (0x00543023) sd      t0, 0(s0)
+core   0: 0x000000008000001a (0x000044a1) c.li    s1, 8
+core   0: 0x000000008000001c (0x00004905) c.li    s2, 1
+core   0: >>>>  .Lpcrel_hi1
+core   0: 0x000000008000001e (0x00001997) auipc   s3, 0x1
+core   0: 0x0000000080000022 (0x0d298993) addi    s3, s3, 210
+core   0: >>>>  .Lpcrel_hi2
+core   0: 0x0000000080000026 (0x00001a17) auipc   s4, 0x1
+core   0: 0x000000008000002a (0x0eaa0a13) addi    s4, s4, 234
+core   0: >>>>  .Lpcrel_hi3
+core   0: 0x000000008000002e (0x00001a97) auipc   s5, 0x1
+core   0: 0x0000000080000032 (0x0baa8a93) addi    s5, s5, 186
+core   0: 0x0000000080000036 (0xb0202b73) csrr    s6, minstret
+core   0: >>>>  loop_start
+core   0: 0x000000008000003a (0x00008326) c.mv    t1, s1
+core   0: 0x000000008000003c (0x000083ce) c.mv    t2, s3
+core   0: 0x000000008000003e (0x00008e52) c.mv    t3, s4
+core   0: 0x0000000080000040 (0xf0000553) fmv.w.x fa0, zero
+core   0: >>>>  inner
+core   0: 0x0000000080000044 (0x0d1372d7) vsetvli t0, t1, e32, m2, ta, ma
+core   0: 0x0000000080000048 (0x0203e407) vle32.v v8, (t2)
+core   0: 0x000000008000004c (0x020e6807) vle32.v v16, (t3)
+core   0: 0x0000000080000050 (0x92881457) vfmul.vv v8, v8, v16
+core   0: 0x0000000080000054 (0x42055c57) vfmv.s.f v24, fa0
+core   0: 0x0000000080000058 (0x068c1c57) vfredusum.vs v24, v8, v24
+core   0: 0x000000008000005c (0x43801557) vfmv.f.s fa0, v24
+core   0: 0x0000000080000060 (0x00229e93) slli    t4, t0, 2
+core   0: 0x0000000080000064 (0x000093f6) c.add   t2, t4
+core   0: 0x0000000080000066 (0x00009e76) c.add   t3, t4
+core   0: 0x0000000080000068 (0x40530333) sub     t1, t1, t0
+core   0: 0x000000008000006c (0xfc031ce3) bnez    t1, pc - 40
+core   0: 0x0000000080000070 (0x00aaa027) fsw     fa0, 0(s5)
+core   0: 0x0000000080000074 (0x0000197d) c.addi  s2, -1
+core   0: 0x0000000080000076 (0x00090463) beqz    s2, pc + 8
+core   0: >>>>  loop_end
+core   0: 0x000000008000007e (0xb0202bf3) csrr    s7, minstret
+core   0: 0x0000000080000082 (0x416b8bb3) sub     s7, s7, s6
+core   0: 0x0000000080000086 (0x00000001) c.nop
+core   0: 0x0000000080000088 (0x01743423) sd      s7, 8(s0)
+core   0: 0x000000008000008c (0x000aa283) lw      t0, 0(s5)
+core   0: 0x0000000080000090 (0x00543823) sd      t0, 16(s0)
+core   0: 0x0000000080000094 (0x00643c23) sd      t1, 24(s0)
+core   0: 0x0000000080000098 (0xc2002373) csrr    t1, vl
+core   0: 0x000000008000009c (0x02643023) sd      t1, 32(s0)
+core   0: >>>>  .Lpcrel_hi4
+core   0: 0x00000000800000a0 (0x00001597) auipc   a1, 0x1
+core   0: 0x00000000800000a4 (0xfe058593) addi    a1, a1, -32
+core   0: >>>>  .Lpcrel_hi5
+core   0: 0x00000000800000a8 (0x00001617) auipc   a2, 0x1
+core   0: 0x00000000800000ac (0xf5860613) addi    a2, a2, -168
+core   0: 0x00000000800000b0 (0x0ff0000f) fence   iorw,iorw
+core   0: 0x00000000800000b4 (0x0000e20c) c.sd    a1, 0(a2)
+core   0: >>>>  .Lpcrel_hi6
+core   0: 0x00000000800000b6 (0x00001697) auipc   a3, 0x1
+core   0: 0x00000000800000ba (0xf8a68693) addi    a3, a3, -118
+core   0: >>>>  wait1
+core   0: 0x00000000800000be (0x00006288) c.ld    a0, 0(a3)
+core   0: 0x00000000800000c0 (0x0000dd7d) c.beqz  a0, pc - 2
+core   0: >>>>  wait1
+core   0: 0x00000000800000be (0x00006288) c.ld    a0, 0(a3)
+core   0: 0x00000000800000c0 (0x0000dd7d) c.beqz  a0, pc - 2

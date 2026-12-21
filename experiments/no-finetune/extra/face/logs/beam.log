@@ -1,0 +1,59 @@
+beam 0 19
+beam 1 348
+beam 2 562
+beam 3 576
+beam 4 672
+beam 5 768
+beam 6 864
+beam 7 960
+beam 8 1176
+beam 9 1272
+beam 10 1272
+beam 11 1368
+beam 12 1392
+beam 13 1392
+beam 14 1392
+beam 15 1392
+beam 16 1392
+beam 17 1392
+beam 18 1392
+beam 19 1392
+beam 20 1392
+beam 21 1392
+beam 22 1392
+beam 23 1392
+beam 24 1392
+beam 25 1392
+beam 26 1392
+beam 27 1392
+beam 28 1392
+beam 29 1392
+beam 30 1392
+beam 31 1392
+beam 32 1392
+beam 33 1392
+beam 34 1392
+beam 35 1392
+beam 36 1392
+beam 37 1392
+beam 38 1392
+beam 39 1392
+beam 40 1392
+beam 41 1392
+beam 42 1392
+beam 43 1392
+beam 44 1392
+beam 45 1392
+beam 46 1392
+beam 47 1392
+beam 48 1392
+beam 49 1392
+beam 50 1392
+beam 51 1392
+beam 52 1392
+beam 53 1392
+BSR-beam selection CE/correct/proxy 0.12079383432865143 32 0.75617061046674
+BSR-beam selection CE/correct/proxy 0.1207910105586052 32 0.756214779082914
+BSR-beam selection CE/correct/proxy 0.12078722566366196 32 0.7564030370219386
+BSR-beam 0.20077255278622452
+BSR-beam {'correct': 987, 'n': 1000, 'metric': 'verification_pct', 'score': 98.7, 'threshold': 0.22350000000000003, 'err': 9.000301361083984e-06}

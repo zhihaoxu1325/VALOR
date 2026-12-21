@@ -1,0 +1,60 @@
+beam 0 19
+beam 1 192
+beam 2 360
+beam 3 432
+beam 4 504
+beam 5 576
+beam 6 738
+beam 7 816
+beam 8 888
+beam 9 1048
+beam 10 1121
+beam 11 1272
+beam 12 1392
+beam 13 1392
+beam 14 1392
+beam 15 1392
+beam 16 1392
+beam 17 1392
+beam 18 1392
+beam 19 1392
+beam 20 1392
+beam 21 1392
+beam 22 1392
+beam 23 1392
+beam 24 1392
+beam 25 1392
+beam 26 1392
+beam 27 1392
+beam 28 1392
+beam 29 1392
+beam 30 1392
+beam 31 1392
+beam 32 1392
+beam 33 1392
+beam 34 1392
+beam 35 1392
+beam 36 1392
+beam 37 1392
+beam 38 1392
+beam 39 1392
+beam 40 1392
+beam 41 1392
+beam 42 1392
+beam 43 1392
+beam 44 1392
+beam 45 1392
+beam 46 1392
+beam 47 1392
+beam 48 1392
+beam 49 1392
+beam 50 1392
+beam 51 1392
+beam 52 1392
+beam 53 1392
+BSR-beam selection CE/correct/proxy 3.811042070388794 46 2.5006593984471266
+BSR-beam selection CE/correct/proxy 3.84382963180542 43 2.5016403423544307
+BSR-beam selection CE/correct/proxy 3.8550796508789062 44 2.5021561611465173
+BSR-beam 0.200544643787262
+PT ORT max error 1.1086463928222656e-05
+BSR-beam correct 314 time 40.925865173339844

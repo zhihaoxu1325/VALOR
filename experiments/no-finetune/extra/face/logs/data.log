@@ -1,0 +1,2 @@
+2026-12-21 23:56:17.249 python[37149:48667688] 2026-12-21 23:56:17.249526 [W:onnxruntime:, execution_frame.cc:943 VerifyOutputSizes] Expected shape from model of {1,512} does not match actual shape of {8,512} for output 683
+source check 1.2636185e-05

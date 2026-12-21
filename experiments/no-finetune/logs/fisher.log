@@ -1,0 +1,82 @@
+gradients 16 2.4048879146575928
+gradients 32 4.816064834594727
+gradients 48 7.214563846588135
+gradients 64 9.623778820037842
+gradients 80 12.034523010253906
+gradients 96 14.433647871017456
+gradients 112 16.83284282684326
+gradients 128 19.247917890548706
+gradients 144 21.657614946365356
+gradients 160 24.070459842681885
+gradients 176 26.502470016479492
+gradients 192 28.920740842819214
+gradients 208 31.329063892364502
+gradients 224 33.74809503555298
+gradients 240 36.164467096328735
+gradients 256 38.58259987831116
+$VALOR_HOME/src/fisher.py:21: RuntimeWarning: divide by zero encountered in matmul
+  g+=v@v.T;left-=k
+$VALOR_HOME/src/fisher.py:21: RuntimeWarning: overflow encountered in matmul
+  g+=v@v.T;left-=k
+$VALOR_HOME/src/fisher.py:21: RuntimeWarning: invalid value encountered in matmul
+  g+=v@v.T;left-=k
+conv1 38.66371488571167
+layer1.0.conv1 38.70532488822937
+layer1.0.conv2 38.81438493728638
+layer1.0.conv3 38.820148944854736
+layer1.0.downsample.0 38.83187294006348
+layer1.1.conv1 38.90300989151001
+layer1.1.conv2 38.908607006073
+layer1.1.conv3 39.07377290725708
+layer1.2.conv1 39.07743811607361
+layer1.2.conv2 39.08295392990112
+layer1.2.conv3 39.08552289009094
+layer2.0.conv1 39.09037709236145
+layer2.0.conv2 40.02273893356323
+layer2.0.conv3 40.62169885635376
+layer2.0.downsample.0 41.348960876464844
+layer2.1.conv1 41.95047473907471
+layer2.1.conv2 43.23285102844238
+layer2.1.conv3 43.84046697616577
+layer2.2.conv1 44.44880390167236
+layer2.2.conv2 45.75765299797058
+layer2.2.conv3 46.371569871902466
+layer2.3.conv1 46.98824095726013
+layer2.3.conv2 48.32244682312012
+layer2.3.conv3 48.94525599479675
+layer3.0.conv1 49.709636926651
+layer3.0.conv2 53.438507080078125
+layer3.0.conv3 55.08641481399536
+layer3.0.downsample.0 58.224905014038086
+layer3.1.conv1 59.77168798446655
+layer3.1.conv2 63.512085914611816
+layer3.1.conv3 64.31716585159302
+layer3.2.conv1 65.85499501228333
+layer3.2.conv2 69.52976584434509
+layer3.2.conv3 71.10495281219482
+layer3.3.conv1 72.67283892631531
+layer3.3.conv2 76.43783783912659
+layer3.3.conv3 78.01826596260071
+layer3.4.conv1 79.58485388755798
+layer3.4.conv2 83.39801692962646
+layer3.4.conv3 84.96629595756531
+layer3.5.conv1 86.52397084236145
+layer3.5.conv2 90.28911185264587
+layer3.5.conv3 91.86564207077026
+layer4.0.conv1 94.9790370464325
+layer4.0.conv2 108.94587779045105
+layer4.0.conv3 115.2071361541748
+layer4.0.downsample.0 127.68345403671265
+layer4.1.conv1 132.33748579025269
+layer4.1.conv2 143.89260292053223
+layer4.1.conv3 150.15727496147156
+layer4.2.conv1 156.42143893241882
+layer4.2.conv2 170.6616930961609
+layer4.2.conv3 176.9206759929657
+fc 187.07326984405518
+$VALOR_HOME/src/fisher.py:26: RuntimeWarning: divide by zero encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256
+$VALOR_HOME/src/fisher.py:26: RuntimeWarning: overflow encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256
+$VALOR_HOME/src/fisher.py:26: RuntimeWarning: invalid value encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256

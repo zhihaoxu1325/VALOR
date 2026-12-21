@@ -1,0 +1,21 @@
+$VALOR_HOME/src/network.py:9: RuntimeWarning: divide by zero encountered in matmul
+  loss=[np.r_[0,np.maximum(0,1-np.cumsum(s*s)/(s@s))] for s in S]
+$VALOR_HOME/src/network.py:9: RuntimeWarning: overflow encountered in matmul
+  loss=[np.r_[0,np.maximum(0,1-np.cumsum(s*s)/(s@s))] for s in S]
+$VALOR_HOME/src/network.py:9: RuntimeWarning: invalid value encountered in matmul
+  loss=[np.r_[0,np.maximum(0,1-np.cumsum(s*s)/(s@s))] for s in S]
+SVD 0.20424657528565027
+ALDS-1g 0.20001305414397053
+$VALOR_HOME/src/baselines.py:15: RuntimeWarning: divide by zero encountered in matmul
+  return np.where([loss[i][k]*(s@s)+t*unit[i]*k<t*mac[i] for i,(k,s) in enumerate(zip(r,S))],r,0)
+$VALOR_HOME/src/baselines.py:15: RuntimeWarning: overflow encountered in matmul
+  return np.where([loss[i][k]*(s@s)+t*unit[i]*k<t*mac[i] for i,(k,s) in enumerate(zip(r,S))],r,0)
+$VALOR_HOME/src/baselines.py:15: RuntimeWarning: invalid value encountered in matmul
+  return np.where([loss[i][k]*(s@s)+t*unit[i]*k<t*mac[i] for i,(k,s) in enumerate(zip(r,S))],r,0)
+LCNN-C 0.20008450311318038
+PT ORT max error 7.569789886474609e-06
+SVD correct 219 time 24.97671413421631
+PT ORT max error 6.4373016357421875e-06
+ALDS-1g correct 276 time 16.54806900024414
+PT ORT max error 7.152557373046875e-06
+LCNN-C correct 133 time 31.85625982284546

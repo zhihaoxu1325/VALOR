@@ -1,0 +1,81 @@
+gradients 16 3.4443259239196777
+gradients 32 6.888177871704102
+gradients 48 10.289184808731079
+gradients 64 13.725728750228882
+gradients 80 17.1548969745636
+gradients 96 20.600998878479004
+gradients 112 24.03096580505371
+gradients 128 27.459256887435913
+gradients 144 30.92225694656372
+gradients 160 34.3699848651886
+gradients 176 37.81506276130676
+gradients 192 41.277568101882935
+gradients 208 44.78886675834656
+gradients 224 48.203789949417114
+gradients 240 51.661046743392944
+gradients 256 55.12379288673401
+$VALOR_HOME/extra/mobile/src/fisher.py:21: RuntimeWarning: divide by zero encountered in matmul
+  g+=v@v.T;left-=k
+$VALOR_HOME/extra/mobile/src/fisher.py:21: RuntimeWarning: overflow encountered in matmul
+  g+=v@v.T;left-=k
+$VALOR_HOME/extra/mobile/src/fisher.py:21: RuntimeWarning: invalid value encountered in matmul
+  g+=v@v.T;left-=k
+features.0.0 55.159788846969604
+features.1.conv.0.0 55.160192012786865
+features.1.conv.1 55.16033577919006
+features.2.conv.0.0 55.16075778007507
+features.2.conv.1.0 55.18979477882385
+features.2.conv.2 55.19042897224426
+features.3.conv.0.0 55.22124695777893
+features.3.conv.1.0 55.22166299819946
+features.3.conv.2 55.22330665588379
+features.4.conv.0.0 55.22405481338501
+features.4.conv.1.0 55.2244508266449
+features.4.conv.2 55.23655891418457
+features.5.conv.0.0 55.23927187919617
+features.5.conv.1.0 55.23981499671936
+features.5.conv.2 55.26320791244507
+features.6.conv.0.0 55.26451277732849
+features.6.conv.1.0 55.265132904052734
+features.6.conv.2 55.26617193222046
+features.7.conv.0.0 55.268718957901
+features.7.conv.1.0 55.269243001937866
+features.7.conv.2 55.316664934158325
+features.8.conv.0.0 55.321192026138306
+features.8.conv.1.0 55.32204794883728
+features.8.conv.2 55.327569007873535
+features.9.conv.0.0 55.42124080657959
+features.9.conv.1.0 55.422374963760376
+features.9.conv.2 55.42617607116699
+features.10.conv.0.0 55.43001675605774
+features.10.conv.1.0 55.43085980415344
+features.10.conv.2 55.437657833099365
+features.11.conv.0.0 55.442025899887085
+features.11.conv.1.0 55.44280195236206
+features.11.conv.2 55.6257119178772
+features.12.conv.0.0 55.642823934555054
+features.12.conv.1.0 55.643980741500854
+features.12.conv.2 55.652015924453735
+features.13.conv.0.0 55.6993989944458
+features.13.conv.1.0 55.700681924819946
+features.13.conv.2 55.708842754364014
+features.14.conv.0.0 56.045514822006226
+features.14.conv.1.0 56.04667401313782
+features.14.conv.2 56.06576180458069
+features.15.conv.0.0 56.10940980911255
+features.15.conv.1.0 56.111403703689575
+features.15.conv.2 56.1686749458313
+features.16.conv.0.0 56.512099742889404
+features.16.conv.1.0 56.514039754867554
+features.16.conv.2 56.53609871864319
+features.17.conv.0.0 56.61520171165466
+features.17.conv.1.0 56.61891794204712
+features.17.conv.2 56.991190910339355
+features.18.0 57.51683688163757
+classifier.1 59.176501750946045
+$VALOR_HOME/extra/mobile/src/fisher.py:26: RuntimeWarning: divide by zero encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256
+$VALOR_HOME/extra/mobile/src/fisher.py:26: RuntimeWarning: overflow encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256
+$VALOR_HOME/extra/mobile/src/fisher.py:26: RuntimeWarning: invalid value encountered in matmul
+  H=np.sqrt(np.maximum(G@G.T,0))/256

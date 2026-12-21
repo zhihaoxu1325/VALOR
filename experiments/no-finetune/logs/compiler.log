@@ -1,0 +1,11 @@
+Using Python 3.12.12 environment at: tools/venv
+Resolved 3 packages in 1.64s
+Downloading pyarrow (37.0MiB)
+Downloading ziglang (78.6MiB)
+ Downloaded pyarrow
+ Downloaded ziglang
+Prepared 3 packages in 9.93s
+Installed 3 packages in 1.27s
+ + ninja==1.13.2
+ + pyarrow==27.0.0
+ + ziglang==0.14.1

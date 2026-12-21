@@ -1,0 +1,13 @@
+{'method': 'SVD', 'unique_ranks': 1, 'top1_pct': 21.9, 'accuracy_loss_pp': 58.9, 'flop_reduction_pct': 20.4247, 'instruction_reduction_pct': 8.2017}
+{'method': 'ALDS-1g', 'unique_ranks': 1, 'top1_pct': 27.6, 'accuracy_loss_pp': 53.2, 'flop_reduction_pct': 20.0013, 'instruction_reduction_pct': 11.6514}
+{'method': 'BSR-beam', 'unique_ranks': 1, 'top1_pct': 31.4, 'accuracy_loss_pp': 49.4, 'flop_reduction_pct': 20.0545, 'instruction_reduction_pct': 14.2238}
+{'method': 'LCNN-C', 'unique_ranks': 1, 'top1_pct': 13.3, 'accuracy_loss_pp': 67.5, 'flop_reduction_pct': 20.0084, 'instruction_reduction_pct': 12.117}
+{'method': 'VALOR', 'unique_ranks': 4, 'top1_pct': 39.7, 'accuracy_loss_pp': 41.1, 'flop_reduction_pct': 20.0109, 'instruction_reduction_pct': 15.1362}
+4 31.4 20.013358 19.599208 20
+8 31.4 20.013358 19.183327 20
+16 31.4 20.013358 18.637448 20
+32 41.2 20.008144 17.44941 20
+64 31.4 20.013358 14.794413 20
+128 40.9 20.013052 10.323453 19
+256 70.2 20.002008 5.965887 19
+35 rows checked against binary counters and predictions

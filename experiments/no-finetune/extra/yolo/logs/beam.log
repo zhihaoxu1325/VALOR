@@ -1,0 +1,146 @@
+beam 0 15
+beam 1 180
+beam 2 219
+beam 3 260
+beam 4 288
+beam 5 432
+beam 6 456
+beam 7 514
+beam 8 668
+beam 9 696
+beam 10 696
+beam 11 696
+beam 12 768
+beam 13 768
+beam 14 840
+beam 15 840
+beam 16 864
+beam 17 1008
+beam 18 1029
+beam 19 1032
+beam 20 1032
+beam 21 1104
+beam 22 1104
+beam 23 1176
+beam 24 1176
+beam 25 1248
+beam 26 1248
+beam 27 1320
+beam 28 1320
+beam 29 1392
+beam 30 1392
+beam 31 1392
+beam 32 1392
+beam 33 1392
+beam 34 1392
+beam 35 1392
+beam 36 1392
+beam 37 1392
+beam 38 1392
+beam 39 1392
+beam 40 1392
+beam 41 1392
+beam 42 1392
+beam 43 1392
+beam 44 1392
+beam 45 1392
+beam 46 1392
+beam 47 1392
+beam 48 1392
+beam 49 1392
+beam 50 1392
+beam 51 1392
+beam 52 1392
+beam 53 1392
+beam 54 1392
+beam 55 1392
+beam 56 1392
+beam 57 1392
+beam 58 1392
+beam 59 1392
+beam 60 1392
+beam 61 1392
+beam 62 1392
+beam 63 1392
+beam 64 1392
+beam 65 1392
+beam 66 1392
+beam 67 1392
+beam 68 1392
+beam 69 1392
+beam 70 1392
+beam 71 1392
+beam 72 1392
+beam 73 1392
+beam 74 1392
+beam 75 1392
+beam 76 1392
+beam 77 1392
+beam 78 1392
+beam 79 1392
+beam 80 1392
+beam 81 1392
+beam 82 1392
+beam 83 1392
+beam 84 1392
+beam 85 1392
+beam 86 1392
+beam 87 1392
+beam 88 1392
+beam 89 1392
+beam 90 1392
+beam 91 1392
+beam 92 1392
+beam 93 1392
+beam 94 1392
+beam 95 1392
+beam 96 1392
+beam 97 1392
+beam 98 1392
+beam 99 1392
+beam 100 1392
+beam 101 1392
+beam 102 1392
+beam 103 1392
+beam 104 1392
+beam 105 1392
+beam 106 1392
+beam 107 1392
+beam 108 1392
+beam 109 1392
+BSR-beam selection CE/correct/proxy 2.093389229470631 None 1.4184736769573825
+BSR-beam selection CE/correct/proxy 2.0921236295689596 None 1.4189587260509036
+BSR-beam selection CE/correct/proxy 2.0921601939189713 None 1.4194611980814285
+BSR-beam 0.20019492447756204
+ORT error 6.580352783203125e-05
+BSR-beam 0 312
+BSR-beam 100 7348
+BSR-beam 200 14852
+BSR-beam 300 22118
+BSR-beam 400 28639
+loading annotations into memory...
+Done (t=0.18s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.22s).
+Accumulating evaluation results...
+DONE (t=0.31s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.395
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.615
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.409
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.176
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.453
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.607
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.319
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.475
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.502
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.254
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.568
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.724
+BSR-beam {'score': 39.47429414169898, 'ap50': 61.48841216045125, 'n': 500, 'metric': 'COCO_AP_50_95', 'err': 6.580352783203125e-05}

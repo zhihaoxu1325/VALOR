@@ -1,0 +1,6 @@
+method,unique_ranks,top1_pct,accuracy_loss_pp,flop_reduction_pct,instruction_reduction_pct
+SVD,1,21.9,58.9,20.4247,8.2017
+ALDS-1g,1,27.6,53.2,20.0013,11.6514
+BSR-beam,1,31.4,49.4,20.0545,14.2238
+LCNN-C,1,13.3,67.5,20.0084,12.117
+VALOR,4,39.7,41.1,20.0109,15.1362

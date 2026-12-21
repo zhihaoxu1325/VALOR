@@ -1,0 +1,8 @@
+Using Python 3.12.12 environment at: $VALOR_HOME/tools/venv
+Resolved 3 packages in 1.68s
+Downloading opencv-python-headless (24.6MiB)
+ Downloaded opencv-python-headless
+Prepared 2 packages in 5.33s
+Installed 2 packages in 16ms
+ + opencv-python-headless==5.1.0.95
+ + pycocotools==2.0.11

@@ -1,0 +1,104 @@
+search 32 84
+VALOR-32 selection CE/correct/proxy 2.0694854154717177 None 1.9857433133448215
+VALOR-32 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-32 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-32 0.20000522649353325
+ORT error 9.632110595703125e-05
+VALOR-32 0 315
+VALOR-32 100 7443
+VALOR-32 200 15240
+VALOR-32 300 22761
+VALOR-32 400 29545
+loading annotations into memory...
+Done (t=0.18s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.13s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.16s).
+Accumulating evaluation results...
+DONE (t=0.27s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.388
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.619
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.405
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.186
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.445
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.601
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.310
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.469
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.495
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.246
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.567
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.724
+VALOR-32 {'score': 38.835405595572794, 'ap50': 61.85471453930981, 'n': 500, 'metric': 'COCO_AP_50_95', 'err': 9.632110595703125e-05}
+search 4 84
+VALOR-4 selection CE/correct/proxy 2.1265514345141128 None 1.9802389861377305
+VALOR-4 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-4 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-4 0.20000522649353325
+identical ranks, reusing VALOR-32 for VALOR-4
+search 8 84
+VALOR-8 selection CE/correct/proxy 2.1265514345141128 None 1.9802389861377305
+VALOR-8 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-8 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-8 0.20000522649353325
+identical ranks, reusing VALOR-32 for VALOR-8
+search 16 84
+VALOR-16 selection CE/correct/proxy 2.1265514345141128 None 1.9802389861377305
+VALOR-16 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-16 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-16 0.20000522649353325
+identical ranks, reusing VALOR-32 for VALOR-16
+search 64 84
+VALOR-64 selection CE/correct/proxy 2.0694854154717177 None 1.9857433133448215
+VALOR-64 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-64 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-64 0.20000522649353325
+identical ranks, reusing VALOR-32 for VALOR-64
+search 128 84
+VALOR-128 selection CE/correct/proxy 2.0694854154717177 None 1.9857433133448215
+VALOR-128 selection CE/correct/proxy 2.006260743000894 None 2.2428415946301854
+VALOR-128 selection CE/correct/proxy 2.0012373549689073 None 2.252419467375498
+VALOR-128 0.20000522649353325
+identical ranks, reusing VALOR-32 for VALOR-128
+search 256 84
+VALOR-256 selection CE/correct/proxy 2.079882213176461 None 2.0073262668719503
+VALOR-256 selection CE/correct/proxy 1.9443018371093785 None 2.23936189744256
+VALOR-256 selection CE/correct/proxy 1.9736336983769434 None 2.2661199107645027
+VALOR-256 0.20006904212578536
+ORT error 9.059906005859375e-05
+VALOR-256 0 312
+VALOR-256 100 7437
+VALOR-256 200 15123
+VALOR-256 300 22546
+VALOR-256 400 29226
+loading annotations into memory...
+Done (t=0.17s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.04s).
+Accumulating evaluation results...
+DONE (t=0.26s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.401
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.633
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.434
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.197
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.460
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.599
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.318
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.477
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.503
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.266
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.570
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.710
+VALOR-256 {'score': 40.12079062634582, 'ap50': 63.28748180568059, 'n': 500, 'metric': 'COCO_AP_50_95', 'err': 9.059906005859375e-05}
