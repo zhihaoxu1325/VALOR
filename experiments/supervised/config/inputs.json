@@ -1,0 +1,27 @@
+{
+  "im4.parquet": {
+    "cache": "FTCACHE",
+    "url": "https://huggingface.co/datasets/kaze-desu/imagenet-4shot-fewshot/resolve/6c27c19ef7c0985710af6fb89300c6cd9229991a/data/train-00000-of-00001.parquet",
+    "sha256": "1beb0586045718c2e3654697c1659f5307cebd1a39d9a697e975e8b2d4fb1830"
+  },
+  "di.zip": {
+    "cache": "FTCACHE",
+    "url": "https://huggingface.co/datasets/lhoestq/digiface1m_720k/resolve/e795837368d356ec8f604a8e74bc6f735ceddc36/subjects_0-1999_72_imgs.zip",
+    "sha256": "29c5347f2287637c646eee7a760cbc392763ecd804e7bb5a9ba6d557fa94f9b3"
+  },
+  "coco.parquet": {
+    "cache": "FTCACHE",
+    "url": "https://huggingface.co/datasets/detection-datasets/coco/resolve/cf0b22332314a937e9dc8a1957b21725430bb41d/data/train-00000-of-00040-67e35002d152155c.parquet",
+    "sha256": "7988824fcc230c9c2e827d06d4c3e8c38a4bb568c2a88caa4a36174c35c8c9dc"
+  },
+  "val.parquet": {
+    "cache": "CACHE_ROOT",
+    "url": "https://huggingface.co/datasets/benjamin-paine/imagenet-1k/resolve/ac6a45918fb830d6d1555b01090d7b991e8f8a4a/data/validation-00000-of-00014.parquet",
+    "sha256": "d6c34e2ca504b2aa6bb45bfbd7bfb1ca6abc4b3a17e31dce9bdac10ff8e13f1e"
+  },
+  "annotations_trainval2017.zip": {
+    "cache": "CACHE_ROOT",
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
+    "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+  }
+}

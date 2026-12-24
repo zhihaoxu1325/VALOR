@@ -1,0 +1,45 @@
+{
+  "experiment": "frozen-ranks-supervised-v1",
+  "selection": "fixed last epoch, no test selection",
+  "search_seed": 855,
+  "finetune_seeds": [
+    1701,
+    2701,
+    3701
+  ],
+  "distill": false,
+  "latency": false,
+  "optimizer": "SGD momentum 0.9, cosine schedule with 5% warmup and 0.1 floor, clip grad norm 5",
+  "weight_decay": 0.0001,
+  "rank_policy": "frozen per_eta_experiment v1",
+  "res": {
+    "batch": 64,
+    "epochs": 3,
+    "lr": 0.003,
+    "dataset": "cls",
+    "loss": "CE smoothing 0.05"
+  },
+  "mob": {
+    "batch": 64,
+    "epochs": 3,
+    "lr": 0.003,
+    "dataset": "cls",
+    "loss": "CE smoothing 0.05"
+  },
+  "arc": {
+    "batch": 64,
+    "epochs": 3,
+    "lr": 0.0002,
+    "dataset": "arc",
+    "loss": "supervised cosine margin head 256 identities s32 m0.15 head_lr_multiplier=20"
+  },
+  "yolo": {
+    "batch": 16,
+    "epochs": 3,
+    "lr": 0.0003,
+    "dataset": "det",
+    "loss": "CIoU+positive/negative BCE objectness+class BCE, supervised matching by anchor shape"
+  },
+  "testing": "same locked subsets as pilot, separate within-model evaluation, no latency, FP32",
+  "instructions": "original fixed-shape weighted kernel counts separate from evaluation, no TVM model measurement"
+}
